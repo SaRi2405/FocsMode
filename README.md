@@ -16,5 +16,5 @@
   - Build command: `npm ci && npm run build`
   - Start command: `npm run start`
 
-  The `start` script runs `vite preview` and listens on `0.0.0.0` using Railway's provided `PORT`.
+  The `start` script serves the built `dist` folder and listens on `0.0.0.0` using Railway's provided `PORT`.
   
